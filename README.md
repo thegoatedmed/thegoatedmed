@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hi, I'm Mohammed 👋 A student getting into AI and machine learning, looking for an AI/ML internship.<br><br>🔭 Building arxiv-rag: hybrid search (BM25 + embeddings + reranking) over 1,000 arXiv papers, with a proper evaluation set to measure what actually works<br>🌱 Learning: retrieval systems, LLMs, evaluation, FastAPI and Docker<br>🧠 Also interested in research, medical imaging and crypto/markets<br>📫 Find me on X and LinkedIn (links below)
+# About Me:
+Hi, I'm Mohammed! A student getting into AI and machine learning, looking for an AI/ML internship.<br><br>- Building arxiv-rag: hybrid search (BM25 + embeddings + reranking) over 1,000 arXiv papers, with a proper evaluation set to measure what actually works<br>- Learning: retrieval systems, LLMs, evaluation, FastAPI and Docker<br>- Also interested in research, medical imaging and crypto/markets<br>- Find me on X and LinkedIn (links below)
 
 
 ## 🌐 Socials:
